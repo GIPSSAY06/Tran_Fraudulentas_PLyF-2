@@ -1,0 +1,11 @@
+Django>=5.0,<6.0
+pandas
+matplotlib
+seaborn
+scikit-learn
+gunicorn
+streamlit
+pandas
+numpy
+matplotlib
+
